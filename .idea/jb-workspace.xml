@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WorkspaceSettings">
+    <project name="demo-beans-registration" path="$PROJECT_DIR$/demo-beans-registration">
+      <vcs id="Git" remoteUrl="https://github.com/belyaev-andrey/demo-beans-registration.git" />
+    </project>
+    <project name="demo-api-versioning" path="$PROJECT_DIR$/demo-api-versioning">
+      <vcs id="Git" remoteUrl="https://github.com/belyaev-andrey/demo-api-versioning.git" />
+    </project>
+    <project name="demo-spring-jpa-aot" path="$PROJECT_DIR$/demo-spring-jpa-aot">
+      <vcs id="Git" remoteUrl="https://github.com/belyaev-andrey/demo-spring-jpa-aot.git" />
+    </project>
+    <project name="demo-twitter-debugger" path="$PROJECT_DIR$/demo-twitter-debugger" />
+    <project name="demo-spring-data-jdbc" path="$PROJECT_DIR$/demo-spring-data-jdbc">
+      <vcs id="Git" remoteUrl="https://github.com/belyaev-andrey/demo-spring-data-jdbc.git" />
+    </project>
+    <project name="demo-spring-security" path="$PROJECT_DIR$/demo-spring-security">
+      <vcs id="Git" remoteUrl="https://github.com/belyaev-andrey/demo-spring-security.git" />
+    </project>
+    <option name="workspace" value="true" />
+  </component>
+</project>
