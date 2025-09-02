@@ -10,7 +10,6 @@
     <project name="demo-spring-jpa-aot" path="$PROJECT_DIR$/demo-spring-jpa-aot">
       <vcs id="Git" remoteUrl="https://github.com/belyaev-andrey/demo-spring-jpa-aot.git" />
     </project>
-    <project name="demo-twitter-debugger" path="$PROJECT_DIR$/demo-twitter-debugger" />
     <project name="demo-spring-data-jdbc" path="$PROJECT_DIR$/demo-spring-data-jdbc">
       <vcs id="Git" remoteUrl="https://github.com/belyaev-andrey/demo-spring-data-jdbc.git" />
     </project>
