@@ -16,6 +16,9 @@
     <project name="demo-spring-security" path="$PROJECT_DIR$/demo-spring-security">
       <vcs id="Git" remoteUrl="https://github.com/belyaev-andrey/demo-spring-security.git" />
     </project>
+    <project name="demo-http-client" path="$PROJECT_DIR$/demo-http-client">
+      <vcs id="Git" remoteUrl="https://github.com/belyaev-andrey/demo-http-client.git" />
+    </project>
     <option name="workspace" value="true" />
   </component>
 </project>
